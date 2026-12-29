@@ -19,7 +19,9 @@
     table { width:100%; border-collapse:collapse; margin:1rem 0 1.5rem; }
     th,td { padding:.55rem .7rem; text-align:left; border-bottom:1px solid #e3e0d8; vertical-align:top; }
     th { color:var(--navy); background:#f0eee8; }
-    code { font-family:"Zuanibonio",ui-monospace,SFMono-Regular,Consolas,monospace; background:#efede7; padding:.08rem .3rem; border-radius:3px; }
+    code { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; background:#efede7; padding:.08rem .3rem; border-radius:3px; }
+    code.zua, pre.zua { font-family:"Zuanibonio",sans-serif; }
+    pre.zua { overflow-x:auto; padding:1rem; background:#efede7; border-radius:5px; font-size:1.35rem; line-height:1.8; white-space:pre-wrap; overflow-wrap:anywhere; }
     .note { border-left:3px solid var(--gold); padding:.65rem 1rem; background:#f2f0e9; }
     footer { border-top:1px solid #ddd8cc; padding-top:1rem; color:var(--muted); font-size:.9rem; }
     @media(max-width:600px) { th,td { padding:.45rem; } body { font-size:15px; } }
@@ -36,24 +38,24 @@
   <h2>1. Sounds and Writing</h2>
   <h3>Vowels</h3>
   <table><thead><tr><th>Letters</th><th>IPA</th></tr></thead><tbody>
-    <tr><td><code>a e o u i</code></td><td>/a e o u i/</td></tr>
+    <tr><td><code class="zua">a e o u i</code></td><td>/a e o u i/</td></tr>
   </tbody></table>
   <h3>Consonants</h3>
   <p>The consonant inventory consists of 26 phonemes:</p>
   <table><thead><tr><th>Letter</th><th>IPA</th><th>Letter</th><th>IPA</th></tr></thead><tbody>
-    <tr><td><code>p</code></td><td>/p/</td><td><code>b</code></td><td>/b/</td></tr>
-    <tr><td><code>t</code></td><td>/t/</td><td><code>d</code></td><td>/d/</td></tr>
-    <tr><td><code>k</code></td><td>/k/</td><td><code>g</code></td><td>/ɡ/</td></tr>
-    <tr><td><code>f</code></td><td>/f/</td><td><code>v</code></td><td>/v/</td></tr>
-    <tr><td><code>s</code></td><td>/s/</td><td><code>z</code></td><td>/z/</td></tr>
-    <tr><td><code>ṣ</code></td><td>/ʃ/</td><td><code>h</code></td><td>/h/</td></tr>
-    <tr><td><code>þ</code></td><td>/θ/</td><td><code>ð</code></td><td>/ð/</td></tr>
-    <tr><td><code>m</code></td><td>/m/</td><td><code>n</code></td><td>/n/</td></tr>
-    <tr><td><code>r</code></td><td>/ɹ/</td><td><code>j</code></td><td>/j/</td></tr>
-    <tr><td><code>w</code></td><td>/w/</td><td><code>l</code></td><td>/l/</td></tr>
-    <tr><td><code>c</code></td><td>/tʃ/</td><td><code>ḥ</code></td><td>/x/</td></tr>
-    <tr><td><code>ṭ</code></td><td>/ts/</td><td><code>ẓ</code></td><td>/ʒ/</td></tr>
-    <tr><td><code>ñ</code></td><td>/ɲ/</td><td><code>ŋ</code></td><td>/ŋ/</td></tr>
+    <tr><td><code class="zua">p</code></td><td>/p/</td><td><code class="zua">b</code></td><td>/b/</td></tr>
+    <tr><td><code class="zua">t</code></td><td>/t/</td><td><code class="zua">d</code></td><td>/d/</td></tr>
+    <tr><td><code class="zua">k</code></td><td>/k/</td><td><code class="zua">g</code></td><td>/ɡ/</td></tr>
+    <tr><td><code class="zua">f</code></td><td>/f/</td><td><code class="zua">v</code></td><td>/v/</td></tr>
+    <tr><td><code class="zua">s</code></td><td>/s/</td><td><code class="zua">z</code></td><td>/z/</td></tr>
+    <tr><td><code class="zua">ṣ</code></td><td>/ʃ/</td><td><code class="zua">h</code></td><td>/h/</td></tr>
+    <tr><td><code class="zua">þ</code></td><td>/θ/</td><td><code class="zua">ð</code></td><td>/ð/</td></tr>
+    <tr><td><code class="zua">m</code></td><td>/m/</td><td><code class="zua">n</code></td><td>/n/</td></tr>
+    <tr><td><code class="zua">r</code></td><td>/ɹ/</td><td><code class="zua">j</code></td><td>/j/</td></tr>
+    <tr><td><code class="zua">w</code></td><td>/w/</td><td><code class="zua">l</code></td><td>/l/</td></tr>
+    <tr><td><code class="zua">c</code></td><td>/tʃ/</td><td><code class="zua">ḥ</code></td><td>/x/</td></tr>
+    <tr><td><code class="zua">ṭ</code></td><td>/ts/</td><td><code class="zua">ẓ</code></td><td>/ʒ/</td></tr>
+    <tr><td><code class="zua">ñ</code></td><td>/ɲ/</td><td><code class="zua">ŋ</code></td><td>/ŋ/</td></tr>
   </tbody></table>
   <p>The language is written using the Ẓuanibonio script. It can also be transliterated into the Latin alphabet. Uppercase and lowercase letters do not distinguish meaning.</p>
   <h3>Phonotactics and stress</h3>
@@ -62,37 +64,37 @@
   <h2>2. Word Formation</h2>
   <p>Lexical words are formed from a root with optional prefixes and suffixes. The general order is:</p>
   <p class="note"><code>prefix(es) + root + derivational suffix(es) + grammatical ending(s)</code></p>
-  <p>Lexical roots begin with <code>i</code> and end with <code>i</code>. Grammatical particles and other independent function words are not subject to this root-shape requirement. Affixes attach directly to the stem; no hyphen is written in ordinary words.</p>
+  <p>Lexical roots begin with <code class="zua">i</code> and end with <code class="zua">i</code>. Grammatical particles and other independent function words are not subject to this root-shape requirement. Affixes attach directly to the stem; no hyphen is written in ordinary words.</p>
   <p>When more than one prefix is used, their order is: negation, ability or possibility, repetition, causation, and proper-noun marking, followed by the root. Derivational suffixes precede inflectional endings. For nouns, the plural marker precedes the case ending.</p>
   <p>Ẓuanibonio is formed from the proper-noun prefix, the root meaning “good,” and the nominative ending.</p>
 
   <h2>3. Nouns</h2>
   <p>Nouns have singular and plural forms. Singular is unmarked; the plural marker is placed after the root and any derivational suffixes. Nouns take one of four cases.</p>
   <table><thead><tr><th>Case ending</th><th>Case</th><th>Function</th></tr></thead><tbody>
-    <tr><td><code>-o</code></td><td>Nominative</td><td>Subject</td></tr>
-    <tr><td><code>-os</code></td><td>Genitive</td><td>Possession or association</td></tr>
-    <tr><td><code>-om</code></td><td>Dative</td><td>Indirect object or recipient</td></tr>
-    <tr><td><code>-og</code></td><td>Accusative</td><td>Direct object</td></tr>
+    <tr><td><code class="zua">-o</code></td><td>Nominative</td><td>Subject</td></tr>
+    <tr><td><code class="zua">-os</code></td><td>Genitive</td><td>Possession or association</td></tr>
+    <tr><td><code class="zua">-om</code></td><td>Dative</td><td>Indirect object or recipient</td></tr>
+    <tr><td><code class="zua">-og</code></td><td>Accusative</td><td>Direct object</td></tr>
   </tbody></table>
   <p>The order is root, derivational suffix, plural marker if applicable, and case ending. Pronouns use the same case endings.</p>
 
   <h2>4. Pronouns</h2>
   <table><thead><tr><th>Person</th><th>Singular</th><th>Plural</th></tr></thead><tbody>
-    <tr><td>First</td><td><code>imi</code></td><td><code>imimen</code></td></tr>
-    <tr><td>Second</td><td><code>iti</code></td><td><code>itimen</code></td></tr>
-    <tr><td>Third</td><td><code>isi</code></td><td><code>isimen</code></td></tr>
+    <tr><td>First</td><td><code class="zua">imi</code></td><td><code class="zua">imimen</code></td></tr>
+    <tr><td>Second</td><td><code class="zua">iti</code></td><td><code class="zua">itimen</code></td></tr>
+    <tr><td>Third</td><td><code class="zua">isi</code></td><td><code class="zua">isimen</code></td></tr>
   </tbody></table>
   <p>Pronouns take noun case endings in the same way as other nouns.</p>
 
   <h2>5. Verbs</h2>
   <p>Verbs do not change according to person or number. Tense and aspect are marked by endings.</p>
   <table><thead><tr><th>Ending</th><th>Meaning</th></tr></thead><tbody>
-    <tr><td><code>-e</code></td><td>Present</td></tr>
-    <tr><td><code>-en</code></td><td>Future</td></tr>
-    <tr><td><code>-ed</code></td><td>Past</td></tr>
-    <tr><td><code>-eg</code></td><td>Present progressive</td></tr>
+    <tr><td><code class="zua">-e</code></td><td>Present</td></tr>
+    <tr><td><code class="zua">-en</code></td><td>Future</td></tr>
+    <tr><td><code class="zua">-ed</code></td><td>Past</td></tr>
+    <tr><td><code class="zua">-eg</code></td><td>Present progressive</td></tr>
   </tbody></table>
-  <p>Derivational suffixes precede the tense or aspect ending. The copula is based on the root <code>iari</code> and follows the same tense and aspect pattern.</p>
+  <p>Derivational suffixes precede the tense or aspect ending. The copula is based on the root <code class="zua">iari</code> and follows the same tense and aspect pattern.</p>
 
   <h2>6. Adjectives and Adverbs</h2>
   <p>Adjectives and adverbs are marked by their respective part-of-speech endings. Adjectives do not agree with nouns in number or case. Adjectives normally precede the nouns they modify. Adverbs normally precede the words or phrases they modify.</p>
@@ -103,70 +105,74 @@
 
   <h2>8. Demonstratives</h2>
   <table><thead><tr><th>Form</th><th>Meaning</th><th>Use</th></tr></thead><tbody>
-    <tr><td><code>ṭe</code></td><td>This / these</td><td>Near the speaker</td></tr>
-    <tr><td><code>na</code></td><td>That / those</td><td>Far from the speaker</td></tr>
+    <tr><td><code class="zua">ṭe</code></td><td>This / these</td><td>Near the speaker</td></tr>
+    <tr><td><code class="zua">na</code></td><td>That / those</td><td>Far from the speaker</td></tr>
   </tbody></table>
   <p>Demonstratives precede the noun.</p>
 
   <h2>9. Questions</h2>
-  <p>Yes–no questions are marked by the final particle <code>ma</code>. Wh-questions use an interrogative word in the position of the constituent being questioned and generally do not take <code>ma</code>.</p>
+  <p>Yes–no questions are marked by the final particle <code class="zua">ma</code>. Wh-questions use an interrogative word in the position of the constituent being questioned and generally do not take <code class="zua">ma</code>.</p>
   <table><thead><tr><th>Form</th><th>Meaning</th></tr></thead><tbody>
-    <tr><td><code>ṣei</code></td><td>Who</td></tr>
-    <tr><td><code>ṣenme</code></td><td>What</td></tr>
-    <tr><td><code>nali</code></td><td>Where</td></tr>
-    <tr><td><code>ṣenṣi</code></td><td>When</td></tr>
-    <tr><td><code>weiṣenme</code></td><td>Why</td></tr>
-    <tr><td><code>zenme</code></td><td>How</td></tr>
-    <tr><td><code>duoṣao</code></td><td>How many / how much</td></tr>
-    <tr><td><code>nage</code></td><td>Which</td></tr>
+    <tr><td><code class="zua">ṣei</code></td><td>Who</td></tr>
+    <tr><td><code class="zua">ṣenme</code></td><td>What</td></tr>
+    <tr><td><code class="zua">nali</code></td><td>Where</td></tr>
+    <tr><td><code class="zua">ṣenṣi</code></td><td>When</td></tr>
+    <tr><td><code class="zua">weiṣenme</code></td><td>Why</td></tr>
+    <tr><td><code class="zua">zenme</code></td><td>How</td></tr>
+    <tr><td><code class="zua">duoṣao</code></td><td>How many / how much</td></tr>
+    <tr><td><code class="zua">nage</code></td><td>Which</td></tr>
   </tbody></table>
 
   <h2>10. Prepositions</h2>
   <p>Prepositions precede their noun phrase; the noun phrase takes the accusative case.</p>
   <table><thead><tr><th>Form</th><th>Meaning</th></tr></thead><tbody>
-    <tr><td><code>zai</code></td><td>At / in</td></tr>
-    <tr><td><code>dao</code></td><td>To / toward</td></tr>
-    <tr><td><code>ṭong</code></td><td>From</td></tr>
-    <tr><td><code>gei</code></td><td>To / for</td></tr>
-    <tr><td><code>jong</code></td><td>Using / with</td></tr>
-    <tr><td><code>wei</code></td><td>For</td></tr>
-    <tr><td><code>gen</code></td><td>With / together with</td></tr>
-    <tr><td><code>bi</code></td><td>Than</td></tr>
+    <tr><td><code class="zua">zai</code></td><td>At / in</td></tr>
+    <tr><td><code class="zua">dao</code></td><td>To / toward</td></tr>
+    <tr><td><code class="zua">ṭong</code></td><td>From</td></tr>
+    <tr><td><code class="zua">gei</code></td><td>To / for</td></tr>
+    <tr><td><code class="zua">jong</code></td><td>Using / with</td></tr>
+    <tr><td><code class="zua">wei</code></td><td>For</td></tr>
+    <tr><td><code class="zua">gen</code></td><td>With / together with</td></tr>
+    <tr><td><code class="zua">bi</code></td><td>Than</td></tr>
   </tbody></table>
 
   <h2>11. Conjunctions</h2>
   <table><thead><tr><th>Form</th><th>Meaning</th></tr></thead><tbody>
-    <tr><td><code>he</code></td><td>And</td></tr>
-    <tr><td><code>huo</code></td><td>Or</td></tr>
-    <tr><td><code>dan</code></td><td>But</td></tr>
-    <tr><td><code>jinwei</code></td><td>Because</td></tr>
-    <tr><td><code>suoji</code></td><td>Therefore</td></tr>
-    <tr><td><code>ruguo</code></td><td>If</td></tr>
-    <tr><td><code>suiran</code></td><td>Although</td></tr>
-    <tr><td><code>dang</code></td><td>When</td></tr>
+    <tr><td><code class="zua">he</code></td><td>And</td></tr>
+    <tr><td><code class="zua">huo</code></td><td>Or</td></tr>
+    <tr><td><code class="zua">dan</code></td><td>But</td></tr>
+    <tr><td><code class="zua">jinwei</code></td><td>Because</td></tr>
+    <tr><td><code class="zua">suoji</code></td><td>Therefore</td></tr>
+    <tr><td><code class="zua">ruguo</code></td><td>If</td></tr>
+    <tr><td><code class="zua">suiran</code></td><td>Although</td></tr>
+    <tr><td><code class="zua">dang</code></td><td>When</td></tr>
   </tbody></table>
 
   <h2>12. Comparison</h2>
-  <p>The comparative uses <code>bi</code> (“than”). The superlative uses <code>zui</code> (“most”).</p>
+  <p>The comparative uses <code class="zua">bi</code> (“than”). The superlative uses <code class="zua">zui</code> (“most”).</p>
 
   <h2>13. Numerals</h2>
   <p>Ẓuanibonio uses a decimal numeral system. Numerals precede the nouns they quantify.</p>
   <table><thead><tr><th>Number</th><th>Form</th><th>Number</th><th>Form</th></tr></thead><tbody>
-    <tr><td>0</td><td><code>ling</code></td><td>1</td><td><code>i</code></td></tr>
-    <tr><td>2</td><td><code>er</code></td><td>3</td><td><code>san</code></td></tr>
-    <tr><td>4</td><td><code>si</code></td><td>5</td><td><code>u</code></td></tr>
-    <tr><td>6</td><td><code>liu</code></td><td>7</td><td><code>ci</code></td></tr>
-    <tr><td>8</td><td><code>ba</code></td><td>9</td><td><code>ciu</code></td></tr>
+    <tr><td>0</td><td><code class="zua">ling</code></td><td>1</td><td><code class="zua">i</code></td></tr>
+    <tr><td>2</td><td><code class="zua">er</code></td><td>3</td><td><code class="zua">san</code></td></tr>
+    <tr><td>4</td><td><code class="zua">si</code></td><td>5</td><td><code class="zua">u</code></td></tr>
+    <tr><td>6</td><td><code class="zua">liu</code></td><td>7</td><td><code class="zua">ci</code></td></tr>
+    <tr><td>8</td><td><code class="zua">ba</code></td><td>9</td><td><code class="zua">ciu</code></td></tr>
   </tbody></table>
   <table><thead><tr><th>Place value</th><th>Form</th></tr></thead><tbody>
-    <tr><td>10</td><td><code>ṣi</code></td></tr>
-    <tr><td>100</td><td><code>bai</code></td></tr>
-    <tr><td>1,000</td><td><code>cian</code></td></tr>
-    <tr><td>10,000</td><td><code>wan</code></td></tr>
+    <tr><td>10</td><td><code class="zua">ṣi</code></td></tr>
+    <tr><td>100</td><td><code class="zua">bai</code></td></tr>
+    <tr><td>1,000</td><td><code class="zua">cian</code></td></tr>
+    <tr><td>10,000</td><td><code class="zua">wan</code></td></tr>
   </tbody></table>
 
   <h2>14. Relative Clauses</h2>
   <p>The relative-clause marker follows the head noun. The relative clause comes immediately after that marker.</p>
+
+  <h2>15. Writing Practice</h2>
+  <p class="note">The complete set of letters, displayed consecutively:</p>
+  <pre class="zua">abcdefghijklmnopqrstuvwxyzṣþðḥṭẓñŋ</pre>
 
 </main>
 </body>
