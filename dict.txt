@@ -1,92 +1,72 @@
-# One entry per line: word English translation
-# Separate the headword from its English translation with one space.
-# The build workflow generates dictionary/index.html from this file.
-a- adjective-forming ending
-bu- negation prefix
-dang when
-dan but
-dao to; toward
-de relative-clause marker
-duoṣao how many; how much
-e present-tense ending
-ed past-tense ending
-eg present-progressive ending
-en future-tense ending
-er two
-f- [reserved]
-gei to; for
-gen with; together with
-he and
-huo or
+-a adjective-forming ending
+-u adverb-forming ending
+-e present tense
+-en future tense
+-ed past tense
+-eg present progressive
+-o nominative case
+-os genitive case
+-om dative case
+-og accusative case
+-men plural
+-ẓe agent; person
+-ḥua to make; to turn into
+-ṣiŋ quality; property
+-ṭi diminutive; affectionate
+bu- negation
+ke- ability; possibility
+zai- repetition; doing again
+ṣi- causation
+ẓuan- proper-noun marker
 i one
-iari to be; copula root
-imi I; me
-iboni good
-isi he; she; it; they
-iti you
-ke- ability; possibility prefix
-ling zero
+er two
+san three
+si four
+u five
 liu six
-ma yes–no question particle
-nage which
+ci seven
+ba eight
+ciu nine
+ling zero
+ṣi ten
+bai one hundred
+cian one thousand
+wan ten thousand
+imi I; me
+imimen we; us
+iti you
+itimen you (plural)
+isi he; she; it
+isimen they; them
+iari to be; copula
+iboni good
+ṭe this; these
 na that; those
-nali where
-ñ- [reserved]
-o nominative case ending
-og accusative case ending
-om dative case ending
-os genitive case ending
-ruguo if
 ṣei who
 ṣenme what
+nali where
 ṣenṣi when
-ṣi causative prefix
-ṣi one hundred? 
-ṣiŋ quality; property suffix
-ṣ- [reserved]
-suiran although
-suoyi therefore
-ṭe this; these
-ṭi diminutive; affectionate suffix
-ṭong from
-u five
-v- [reserved]
-wan ten thousand
-wei for
 weiṣenme why
-yong using; with
-zai at; in
-zai- repetition; doing again prefix
 zenme how
-zui most
-ẓe agent; person suffix
-ẓuan- proper-noun prefix
-ẓuanibonio Ẓuanibonio; the name of the language
+duoṣao how many; how much
+nage which
+zai at; in
+dao to; toward
+ṭong from
+gei to; for
+yong using; with
+wei for
+gen with; together with
 bi than
-bai one hundred
-ba eight
-cian one thousand
-ci seven
-ciu nine
-cian one thousand
-c- [reserved]
-f- [reserved]
+he and
 huo or
-i one
-itimen you (plural)
-imimen we
-isimen they
-j- [reserved]
-k- [reserved]
-l- [reserved]
-m- [reserved]
-n- [reserved]
-p- [reserved]
-r- [reserved]
-s- [reserved]
-t- [reserved]
-u- adverb-forming ending
-ṣ- [reserved]
-ḥua to make; to turn into suffix
-ṭ- [reserved]
-ẓ- [reserved]
+dan but
+yinwei because
+suoyi therefore
+ruguo if
+suiran although
+dang when
+de relative-clause marker
+ma yes-no question marker
+zui most
+ẓuanibonio Ẓuanibonio; the name of the language
