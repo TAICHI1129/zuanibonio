@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ẓuanibonio, an international auxiliary language.">
+  <title>Ẓuanibonio</title>
+  <style>
+    :root { color-scheme:light; --navy:#10243b; --gold:#b69a61; --ink:#263342; --muted:#657383; --paper:#fbfaf7; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; background:var(--paper); color:var(--ink); font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    header { background:var(--navy); color:white; padding:4rem max(1.25rem,calc((100% - 850px)/2)); border-bottom:4px solid var(--gold); }
+    h1 { margin:0; font:bold clamp(2.5rem,8vw,4rem)/1.1 Georgia,serif; }
+    header p { margin:.8rem 0 0; color:#e0e5eb; font-size:1.1rem; }
+    main { max-width:850px; margin:3rem auto; padding:0 1.25rem 4rem; }
+    nav { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; }
+    a { display:block; padding:1.25rem 1.4rem; border:1px solid #ddd8cc; border-left:4px solid var(--gold); background:white; color:var(--navy); text-decoration:none; }
+    a:hover, a:focus-visible { background:#f0eee8; outline:2px solid var(--gold); outline-offset:2px; }
+    strong { display:block; font: bold 1.35rem Georgia,serif; }
+    span { display:block; margin-top:.35rem; color:var(--muted); font-size:.95rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ẓuanibonio</h1>
+    <p>An International Auxiliary Language</p>
+  </header>
+  <main>
+    <nav aria-label="Main navigation">
+      <a href="grammar/">
+        <strong>Grammar</strong>
+        <span>Phonology, morphology, and syntax</span>
+      </a>
+      <a href="dictionary/">
+        <strong>Dictionary</strong>
+        <span>Words and English translations</span>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
